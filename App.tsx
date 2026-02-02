@@ -5,6 +5,8 @@ import { ToastContainer } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 
+import ScrollToTop from './src/components/ScrollToTop';
+
 import Home from './src/pages/Home';
 import About from './src/pages/About';
 import Services from './src/pages/Services';
@@ -17,6 +19,7 @@ const App: React.FC = () => {
   return (
     <Theme appearance="inherit" radius="large" scaling="100%">
       <Router>
+        <ScrollToTop />
         <div className="min-h-screen font-sans">
           <Routes>
             <Route path="/" element={<Home />} />
