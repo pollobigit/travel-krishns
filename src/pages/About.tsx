@@ -29,19 +29,19 @@ export default function About() {
 
   const team = [
     {
-      name: "Tushita Pandey",
+      name: "Abhishek Yadav",
       role: "Visionary Founder",
       image: "/team-1.png",
       bio: "A travel enthusiast with a passion for social change and inclusive tourism."
     },
     {
-      name: "Krishna Singh",
+      name: "Krishna",
       role: "Head of Operations",
       image: "/krishna.jpeg",
       bio: "Expert in logistics and accessible infrastructure for global expeditions."
     },
     {
-      name: "Sarah Chen",
+      name: "Shonali",
       role: "NGO Relations",
       image: "/team-3.png",
       bio: "Dedicated to bridging the gap between corporate travel and grassroots social impact."
